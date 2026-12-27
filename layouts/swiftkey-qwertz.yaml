@@ -1,0 +1,46 @@
+name: "SwiftKey QWERTZ"
+numberRowMode: AlwaysDisabled
+attributes: { moreKeyMode: OnlyExplicit }
+rows:
+  - letters:
+      - {type: base, spec: q, moreKeys: ["1"], hint: "1"}
+      - {type: base, spec: w, moreKeys: ["2"], hint: "2"}
+      - {type: base, spec: e, moreKeys: ["3"], hint: "3"}
+      - {type: base, spec: r, moreKeys: ["4"], hint: "4"}
+      - {type: base, spec: t, moreKeys: ["5"], hint: "5"}
+      - {type: base, spec: z, moreKeys: ["6"], hint: "6"}
+      - {type: base, spec: u, moreKeys: ["7", "ü"], hint: "7"}
+      - {type: base, spec: i, moreKeys: ["8"], hint: "8"}
+      - {type: base, spec: o, moreKeys: ["9", "ö"], hint: "9"}
+      - {type: base, spec: p, moreKeys: ["0"], hint: "0"}
+
+  - letters:
+      - {type: base, spec: a, moreKeys: ["@", "ä"], hint: "@"}
+      - {type: base, spec: s, moreKeys: ["#", "ß"], hint: "#"}
+      - {type: base, spec: d, moreKeys: ["&"], hint: "&"}
+      - {type: base, spec: f, moreKeys: ["*"], hint: "*"}
+      - {type: base, spec: g, moreKeys: ["-"], hint: "-"}
+      - {type: base, spec: h, moreKeys: ["+"], hint: "+"}
+      - {type: base, spec: j, moreKeys: ["="], hint: "="}
+      - {type: base, spec: k, moreKeys: ["("], hint: "("}
+      - {type: base, spec: l, moreKeys: [")"], hint: ")"}
+
+  - letters:
+      - $shift
+      - {type: base, spec: y, moreKeys: ["_"], hint: "_"}
+      - {type: base, spec: x, moreKeys: ["€", "$", "£"], hint: "€"}
+      - {type: base, spec: c, moreKeys: ['"'], hint: '"'}
+      - {type: base, spec: v, moreKeys: ["'"], hint: "'"}
+      - {type: base, spec: b, moreKeys: [":"], hint: ":"}
+      - {type: base, spec: n, moreKeys: [";"], hint: ";"}
+      - {type: base, spec: m, moreKeys: ["/"], hint: "/"}
+      - $delete
+
+  - bottom:
+      - $symbols
+      - type: action
+        attributes: { moreKeyMode: OnlyExplicit }
+      - {type: base, spec: ",", attributes: { moreKeyMode: OnlyExplicit }}
+      - $space
+      - {type: base, spec: ".", moreKeys: ["!", "?"], hint: "!?", attributes: { moreKeyMode: OnlyExplicit }}
+      - $enter
