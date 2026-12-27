@@ -2,7 +2,7 @@
 name = "SwiftKey Grau Blau"
 author = "Momro"
 id = "io.github.momro.SwiftKeyGrayBlue"
-version = 1
+version = 2
 description = "Hellgraue Tasten mit blauen Layer-, Backspace- und Satztasten, inspiriert von SwiftKey."
 
 [options]
@@ -61,6 +61,10 @@ keyboard_container_pressed = "#6E6E6E"
 on_keyboard_container_pressed = "#FFFFFF"
 
 [[matchrules.border]]
+selector = "action pressed"
+asset = "blue_pressed.png"
+
+[[matchrules.border]]
 selector = "label ?123 pressed"
 asset = "blue_pressed.png"
 
@@ -91,6 +95,10 @@ asset = "blue_pressed.png"
 [[matchrules.border]]
 selector = "label . pressed"
 asset = "blue_pressed.png"
+
+[[matchrules.border]]
+selector = "action"
+asset = "blue.png"
 
 [[matchrules.border]]
 selector = "label ?123"
@@ -128,8 +136,8 @@ asset = "blue.png"
 name = "blue.png"
 background_tint = "#8AB4F8"
 foreground_tint = "#102036"
-padding = [0, 0, 0, 0]
-slicing = [0.1, 0.1, 0.9, 0.9]
+padding = [0.029412, 0.027027, 0.029412, 0.027027]
+slicing = [0.123529, 0.121622, 0.876471, 0.878378]
 gap = [1, 1, 1, 1]
 target_density = 640
 
@@ -137,7 +145,7 @@ target_density = 640
 name = "blue_pressed.png"
 background_tint = "#6A9EF0"
 foreground_tint = "#102036"
-padding = [0, 0, 0, 0]
-slicing = [0.1, 0.1, 0.9, 0.9]
+padding = [0.029412, 0.027027, 0.029412, 0.027027]
+slicing = [0.123529, 0.121622, 0.876471, 0.878378]
 gap = [1, 1, 1, 1]
 target_density = 640
