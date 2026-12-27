@@ -2,6 +2,8 @@
 
 Deutsche QWERTZ-Tastaturbelegung für FUTO Keyboard, orientiert an SwiftKey.
 
+Die offiziellen Informationen zu Custom Layouts findest du in der [FUTO-Dokumentation](https://docs.keyboard.futo.tech/settings/customlayouts).
+
 ## Layouts
 
 - `layouts/swiftkey-qwertz.yaml`: Buchstabenebene mit Long-press-Hinweisen
