@@ -1,17 +1,21 @@
 name: "SwiftKey QWERTZ – Sonderzeichen"
 numberRowMode: AlwaysDisabled
-attributes: { moreKeyMode: OnlyExplicit, shiftable: false }
+attributes: { moreKeyMode: OnlyExplicit, shiftable: false, useKeySpecShortcut: false }
 rows:
   - letters:
       - "$"
       - "€"
       - "¥"
       - "¢"
+      - "©"
       - "®"
       - "™"
       - "~"
       - "¿"
   - letters:
+      - type: base
+        spec: "!icon/tab_key|!code/key_tab"
+        attributes: { style: Functional, showPopup: false }
       - "["
       - "]"
       - "{"
@@ -21,6 +25,9 @@ rows:
       - "^"
       - "¡"
   - letters:
+      - type: base
+        spec: "123|!code/key_to_number_layout"
+        attributes: { width: FunctionalKey, style: Functional, showPopup: false }
       - "`"
       - ";"
       - "÷"
@@ -29,17 +36,14 @@ rows:
       - "¦"
       - "¬"
       - $delete
-  - letters:
-      - $gap
+  - bottom:
+      - type: base
+        spec: "abc|!code/key_switch_alpha_symbol"
+        attributes: { width: FunctionalKey, style: Functional, anchored: true, showPopup: false, moreKeyMode: OnlyExplicit }
+      - $space
       - "×"
       - "§"
       - "¶"
       - "°"
-  - bottom:
-      - $alphabet
-      - type: action
-        attributes: { moreKeyMode: OnlyExplicit }
-      - {type: base, spec: ",", attributes: { moreKeyMode: OnlyExplicit }}
-      - $space
-      - {type: base, spec: ".", moreKeys: ["!", "?"], hint: "!?", attributes: { moreKeyMode: OnlyExplicit }}
       - $enter
+    attributes: { style: Normal, moreKeyMode: OnlyExplicit, shiftable: false, useKeySpecShortcut: false }
