@@ -2,7 +2,7 @@ name: "SwiftKey QWERTZ – Zahlen"
 numberRowMode: AlwaysDisabled
 attributes: { moreKeyMode: OnlyExplicit, shiftable: false }
 rows:
-  - numbers: "1 2 3 4 5 6 7 8 9 0"
+  - letters: "1 2 3 4 5 6 7 8 9 0"
   - letters: "@ # $ & _ - ( ) = %"
   - letters:
       - "\""
@@ -15,9 +15,10 @@ rows:
       - "+"
       - $delete
   - bottom:
+      - $alphabet
       - type: base
         spec: "#+=|!code/key_to_number_layout"
-        attributes: { width: FunctionalKey, style: Functional, anchored: true, showPopup: false, moreKeyMode: OnlyExplicit }
+        attributes: { width: FunctionalKey, style: Functional, showPopup: false, moreKeyMode: OnlyExplicit }
       - type: action
         attributes: { moreKeyMode: OnlyExplicit }
       - {type: base, spec: ",", attributes: { moreKeyMode: OnlyExplicit }}

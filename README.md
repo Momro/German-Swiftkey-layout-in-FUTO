@@ -18,6 +18,6 @@ Die Seitenverknüpfungen verwenden die positionsabhängigen FUTO-Namen `custom0`
 2. `swiftkey-numbers.yaml` als **Custom Layout 1**
 3. `swiftkey-symbols.yaml` als **Custom Layout 2**
 
-Danach in der Sprachliste **SwiftKey QWERTZ** auswählen. Die Bedienung erfolgt über **?123** zu den Zahlen, **#+=** zu den Sonderzeichen und **ABC** zurück zu den Buchstaben.
+Danach in der Sprachliste **SwiftKey QWERTZ** auswählen. Die Bedienung erfolgt über **?123** zu den Zahlen und **#+=** zu den Sonderzeichen. **ABC** auf den Zahlen- und Sonderzeichen-Seiten führt direkt zurück zu den Buchstaben.
 
 Falls bereits andere Custom Layouts vorhanden sind oder die Reihenfolge abweicht, müssen die Werte unter `layoutSetOverrides` in `layouts/swiftkey-qwertz.yaml` an die tatsächlichen Indizes angepasst werden. Das Verschieben von Custom Layouts ändert diese Indizes. Vorausgesetzt wird eine FUTO-Version, die `customN`-Verknüpfungen in `layoutSetOverrides` unterstützt.
