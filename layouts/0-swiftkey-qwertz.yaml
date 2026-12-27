@@ -11,9 +11,9 @@ rows:
       - {type: base, spec: q, moreKeys: ["1"], hint: "1"}
       - {type: base, spec: w, moreKeys: ["2"], hint: "2"}
       - {type: base, spec: e, moreKeys: ["3"], hint: "3"}
-      - {type: base, spec: r, moreKeys: ["4"], hint: "4"}
+      - {type: base, spec: r, moreKeys: ["4", "!icon/action_redo|!code/action_redo"], hint: "4"}
       - {type: base, spec: t, moreKeys: ["5"], hint: "5"}
-      - {type: base, spec: z, moreKeys: ["6"], hint: "6"}
+      - {type: base, spec: z, moreKeys: ["6", "!icon/action_undo|!code/action_undo"], hint: "6"}
       - {type: base, spec: u, moreKeys: ["7", "ü"], hint: "7"}
       - {type: base, spec: i, moreKeys: ["8"], hint: "8"}
       - {type: base, spec: o, moreKeys: ["9", "ö"], hint: "9"}
@@ -33,9 +33,9 @@ rows:
   - letters:
       - $shift
       - {type: base, spec: y, moreKeys: ["_"], hint: "_"}
-      - {type: base, spec: x, moreKeys: ["€", "$", "£"], hint: "€"}
-      - {type: base, spec: c, moreKeys: ['"'], hint: '"'}
-      - {type: base, spec: v, moreKeys: ["'"], hint: "'"}
+      - {type: base, spec: x, moreKeys: ["€", "$", "£", "!icon/action_cut|!code/action_cut"], hint: "€"}
+      - {type: base, spec: c, moreKeys: ['"', "!icon/action_copy|!code/action_copy"], hint: '"'}
+      - {type: base, spec: v, moreKeys: ["'", "!icon/action_paste|!code/action_paste"], hint: "'"}
       - {type: base, spec: b, moreKeys: [":"], hint: ":"}
       - {type: base, spec: n, moreKeys: [";"], hint: ";"}
       - {type: base, spec: m, moreKeys: ["/"], hint: "/"}
