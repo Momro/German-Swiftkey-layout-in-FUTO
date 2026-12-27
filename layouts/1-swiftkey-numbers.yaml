@@ -20,7 +20,7 @@ rows:
       - $delete
   - bottom:
       - $alphabet
-      - {type: base, spec: ",", attributes: { moreKeyMode: OnlyExplicit }}
+      - {type: base, spec: ",", moreKeys: ["!text/morekeys_bottomrow_comma"], attributes: { moreKeyMode: OnlyExplicit }}
       - $space
       - {type: base, spec: ".", moreKeys: ["!", "?"], hint: "!?", attributes: { moreKeyMode: OnlyExplicit }}
       - $enter
