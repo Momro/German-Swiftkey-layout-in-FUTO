@@ -1,8 +1,8 @@
 # Format version: 1.0
-name = "SwiftKey Grau Blau V5"
+name = "SwiftKey Grau Blau V6"
 author = "Momro"
-id = "io.github.momro.SwiftKeyGrayBlueV5"
-version = 5
+id = "io.github.momro.SwiftKeyGrayBlueV6"
+version = 6
 description = "Gerundete graue Tasten mit blauer Beschriftung und tieferliegenden Hints."
 
 [options]
@@ -130,7 +130,7 @@ background_tint = "#555555"
 foreground_tint = "#F5F5F5"
 padding = [0, 0, 0, 0]
 slicing = [0.140625, 0.128571, 0.859375, 0.828571]
-gap = [1, 1, 1, 1]
+gap = [1, 0.5, 1, 0.5]
 target_density = 640
 
 [[asset.border]]
@@ -139,7 +139,7 @@ background_tint = "#6E6E6E"
 foreground_tint = "#F5F5F5"
 padding = [0, 0, 0, 0]
 slicing = [0.140625, 0.128571, 0.859375, 0.828571]
-gap = [1, 1, 1, 1]
+gap = [1, 0.5, 1, 0.5]
 target_density = 640
 
 [[asset.border]]
@@ -148,7 +148,7 @@ background_tint = "#2B2B2B"
 foreground_tint = "#8AB4F8"
 padding = [0, 0, 0, 0]
 slicing = [0.140625, 0.128571, 0.859375, 0.828571]
-gap = [1, 1, 1, 1]
+gap = [1, 0.5, 1, 0.5]
 target_density = 640
 
 [[asset.border]]
@@ -157,5 +157,5 @@ background_tint = "#3A3A3A"
 foreground_tint = "#8AB4F8"
 padding = [0, 0, 0, 0]
 slicing = [0.140625, 0.128571, 0.859375, 0.828571]
-gap = [1, 1, 1, 1]
+gap = [1, 0.5, 1, 0.5]
 target_density = 640
