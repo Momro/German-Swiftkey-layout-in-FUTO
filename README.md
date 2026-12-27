@@ -21,3 +21,11 @@ Die Seitenverknüpfungen verwenden die positionsabhängigen FUTO-Namen `custom0`
 Danach in der Sprachliste **SwiftKey QWERTZ** auswählen. Die Bedienung erfolgt über **?123** zu den Zahlen und **#+=** zu den Sonderzeichen. **ABC** auf den Zahlen- und Sonderzeichen-Seiten führt direkt zurück zu den Buchstaben.
 
 Falls bereits andere Custom Layouts vorhanden sind oder die Reihenfolge abweicht, müssen die Werte unter `layoutSetOverrides` in `layouts/0-swiftkey-qwertz.yaml` an die tatsächlichen Indizes angepasst werden. Das Verschieben von Custom Layouts ändert diese Indizes. Vorausgesetzt wird eine FUTO-Version, die `customN`-Verknüpfungen in `layoutSetOverrides` unterstützt.
+
+## Theme
+
+`themes/swiftkey-gray-blue.zip` ist ein importierbares Advanced Theme für **FUTO Keyboard 0.1.30 oder neuer**. Es verwendet hellgraue Tasten sowie Blau für Enter, Layer-Wechsel, Backspace, Komma und Punkt. Hinweise werden zentriert; Text und Hinweise sind vergrößert.
+
+Zum Installieren in **FUTO Settings → Themes** die Importfunktion öffnen und die ZIP-Datei auswählen. Die bearbeitbaren Quelldateien liegen unter `themes/swiftkey/`.
+
+Die Long-press-Optionen nutzen `center_hints`, `scale_text = 1.15` und `scale_hints = 1.2`. Das [FUTO-Theme-Format](https://docs.keyboard.futo.tech/theme/advanced) erlaubt derzeit keine freie Positionierung oder beliebige Skalierung der eigentlichen Popup-Box.

@@ -1,0 +1,143 @@
+# Format version: 1.0
+name = "SwiftKey Grau Blau"
+author = "Momro"
+id = "io.github.momro.SwiftKeyGrayBlue"
+version = 1
+description = "Hellgraue Tasten mit blauen Layer-, Backspace- und Satztasten, inspiriert von SwiftKey."
+
+[options]
+auto_borders = true
+center_hints = true
+roundedness = 1.0
+scale_text = 1.15
+scale_hints = 1.2
+weight_text = 400
+weight_hints = 500
+
+[colors]
+primary = "#8AB4F8"
+on_primary = "#102036"
+primary_container = "#6A9EF0"
+on_primary_container = "#102036"
+inverse_primary = "#B9D3FF"
+secondary = "#A7B3D1"
+on_secondary = "#393B40"
+secondary_container = "#17181C"
+on_secondary_container = "#E6E6EE"
+tertiary = "#ADC6FF"
+on_tertiary = "#102036"
+tertiary_container = "#44567A"
+on_tertiary_container = "#D6E3FF"
+background = "#000000"
+on_background = "#F5F5F5"
+surface = "#121212"
+on_surface = "#F5F5F5"
+surface_variant = "#2B2B2B"
+on_surface_variant = "#D0D0D0"
+surface_tint = "#159BF3"
+inverse_surface = "#E6E6EE"
+inverse_on_surface = "#121316"
+error = "#FA6060"
+on_error = "#663939"
+error_container = "#732323"
+on_error_container = "#FFD6D6"
+outline = "#767A8A"
+outline_variant = "#1D1E24"
+scrim = "#000000"
+surface_bright = "#2C2F38"
+surface_dim = "#0D0D0F"
+surface_container = "#1E2024"
+surface_container_high = "#2C2F38"
+surface_container_highest = "#3C3F47"
+surface_container_low = "#17181C"
+surface_container_lowest = "#000000"
+keyboard_surface = "#000000"
+keyboard_surface_dim = "#000000"
+keyboard_container = "#555555"
+keyboard_container_variant = "#3A3A3A"
+on_keyboard_container = "#F5F5F5"
+keyboard_press = "#2B2B2B"
+keyboard_container_pressed = "#6E6E6E"
+on_keyboard_container_pressed = "#FFFFFF"
+
+[[matchrules.border]]
+selector = "label ?123 pressed"
+asset = "blue_pressed.png"
+
+[[matchrules.border]]
+selector = "label #+= pressed"
+asset = "blue_pressed.png"
+
+[[matchrules.border]]
+selector = "label 123 pressed"
+asset = "blue_pressed.png"
+
+[[matchrules.border]]
+selector = "label ABC pressed"
+asset = "blue_pressed.png"
+
+[[matchrules.border]]
+selector = "label abc pressed"
+asset = "blue_pressed.png"
+
+[[matchrules.border]]
+selector = "icon delete_key pressed"
+asset = "blue_pressed.png"
+
+[[matchrules.border]]
+selector = "label , pressed"
+asset = "blue_pressed.png"
+
+[[matchrules.border]]
+selector = "label . pressed"
+asset = "blue_pressed.png"
+
+[[matchrules.border]]
+selector = "label ?123"
+asset = "blue.png"
+
+[[matchrules.border]]
+selector = "label #+="
+asset = "blue.png"
+
+[[matchrules.border]]
+selector = "label 123"
+asset = "blue.png"
+
+[[matchrules.border]]
+selector = "label ABC"
+asset = "blue.png"
+
+[[matchrules.border]]
+selector = "label abc"
+asset = "blue.png"
+
+[[matchrules.border]]
+selector = "icon delete_key"
+asset = "blue.png"
+
+[[matchrules.border]]
+selector = "label ,"
+asset = "blue.png"
+
+[[matchrules.border]]
+selector = "label ."
+asset = "blue.png"
+
+[[asset.border]]
+name = "blue.png"
+background_tint = "#8AB4F8"
+foreground_tint = "#102036"
+padding = [0, 0, 0, 0]
+slicing = [0.1, 0.1, 0.9, 0.9]
+gap = [1, 1, 1, 1]
+target_density = 640
+
+[[asset.border]]
+name = "blue_pressed.png"
+background_tint = "#6A9EF0"
+foreground_tint = "#102036"
+padding = [0, 0, 0, 0]
+slicing = [0.1, 0.1, 0.9, 0.9]
+gap = [1, 1, 1, 1]
+target_density = 640
