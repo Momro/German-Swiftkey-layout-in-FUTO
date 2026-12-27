@@ -1,0 +1,45 @@
+name: "SwiftKey QWERTZ – Sonderzeichen"
+numberRowMode: AlwaysDisabled
+attributes: { moreKeyMode: OnlyExplicit, shiftable: false }
+rows:
+  - letters:
+      - "$"
+      - "€"
+      - "¥"
+      - "¢"
+      - "®"
+      - "™"
+      - "~"
+      - "¿"
+  - letters:
+      - "["
+      - "]"
+      - "{"
+      - "}"
+      - "<"
+      - ">"
+      - "^"
+      - "¡"
+  - letters:
+      - "`"
+      - ";"
+      - "÷"
+      - "\\"
+      - "|"
+      - "¦"
+      - "¬"
+      - $delete
+  - letters:
+      - $gap
+      - "×"
+      - "§"
+      - "¶"
+      - "°"
+  - bottom:
+      - $alphabet
+      - type: action
+        attributes: { moreKeyMode: OnlyExplicit }
+      - {type: base, spec: ",", attributes: { moreKeyMode: OnlyExplicit }}
+      - $space
+      - {type: base, spec: ".", moreKeys: ["!", "?"], hint: "!?", attributes: { moreKeyMode: OnlyExplicit }}
+      - $enter

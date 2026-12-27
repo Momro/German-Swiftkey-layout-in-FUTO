@@ -1,5 +1,9 @@
 name: "SwiftKey QWERTZ"
 numberRowMode: AlwaysDisabled
+layoutSetOverrides:
+  number: custom1
+  symbols: custom2
+  symbolsShifted: custom2
 attributes: { moreKeyMode: OnlyExplicit }
 rows:
   - letters:
@@ -37,7 +41,9 @@ rows:
       - $delete
 
   - bottom:
-      - $symbols
+      - type: base
+        spec: "?123|!code/key_to_number_layout"
+        attributes: { width: FunctionalKey, style: Functional, anchored: true, showPopup: false, moreKeyMode: OnlyExplicit }
       - type: action
         attributes: { moreKeyMode: OnlyExplicit }
       - {type: base, spec: ",", attributes: { moreKeyMode: OnlyExplicit }}
