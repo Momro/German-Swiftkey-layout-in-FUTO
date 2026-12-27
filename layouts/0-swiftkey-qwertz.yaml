@@ -1,5 +1,6 @@
 name: "SwiftKey QWERTZ"
 numberRowMode: AlwaysDisabled
+rowHeightMode: FillHeight
 layoutSetOverrides:
   number: custom1
   symbols: custom2

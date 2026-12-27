@@ -1,5 +1,6 @@
 name: "SwiftKey QWERTZ – Sonderzeichen"
 numberRowMode: AlwaysDisabled
+rowHeightMode: FillHeight
 attributes: { moreKeyMode: OnlyExplicit, shiftable: false, useKeySpecShortcut: false }
 rows:
   - letters:
