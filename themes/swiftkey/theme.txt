@@ -2,8 +2,8 @@
 name = "SwiftKey Grau Blau"
 author = "Momro"
 id = "io.github.momro.SwiftKeyGrayBlue"
-version = 3
-description = "Eckige graue Tasten mit blauer Beschriftung, inspiriert von SwiftKey."
+version = 4
+description = "Leicht gerundete graue Tasten mit blauer Beschriftung, inspiriert von SwiftKey."
 
 [options]
 auto_borders = true
@@ -128,34 +128,34 @@ asset = "normal.png"
 name = "normal.png"
 background_tint = "#555555"
 foreground_tint = "#F5F5F5"
-padding = [0.029412, 0.04, 0.029412, 0.026667]
-slicing = [0.073529, 0.08, 0.926471, 0.933333]
-gap = [1, 0.85, 1, 0.85]
+padding = [0.029412, 0.121951, 0.029412, 0.024390]
+slicing = [0.117647, 0.195122, 0.882353, 0.902439]
+gap = [1, 0.70, 1, 0.70]
 target_density = 640
 
 [[asset.border]]
 name = "normal_pressed.png"
 background_tint = "#6E6E6E"
 foreground_tint = "#F5F5F5"
-padding = [0.029412, 0.04, 0.029412, 0.026667]
-slicing = [0.073529, 0.08, 0.926471, 0.933333]
-gap = [1, 0.85, 1, 0.85]
+padding = [0.029412, 0.121951, 0.029412, 0.024390]
+slicing = [0.117647, 0.195122, 0.882353, 0.902439]
+gap = [1, 0.70, 1, 0.70]
 target_density = 640
 
 [[asset.border]]
 name = "accent.png"
 background_tint = "#2B2B2B"
 foreground_tint = "#8AB4F8"
-padding = [0.029412, 0.04, 0.029412, 0.026667]
-slicing = [0.073529, 0.08, 0.926471, 0.933333]
-gap = [1, 0.85, 1, 0.85]
+padding = [0.029412, 0.121951, 0.029412, 0.024390]
+slicing = [0.117647, 0.195122, 0.882353, 0.902439]
+gap = [1, 0.70, 1, 0.70]
 target_density = 640
 
 [[asset.border]]
 name = "accent_pressed.png"
 background_tint = "#3A3A3A"
 foreground_tint = "#8AB4F8"
-padding = [0.029412, 0.04, 0.029412, 0.026667]
-slicing = [0.073529, 0.08, 0.926471, 0.933333]
-gap = [1, 0.85, 1, 0.85]
+padding = [0.029412, 0.121951, 0.029412, 0.024390]
+slicing = [0.117647, 0.195122, 0.882353, 0.902439]
+gap = [1, 0.70, 1, 0.70]
 target_density = 640

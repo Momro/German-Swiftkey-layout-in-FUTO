@@ -24,8 +24,8 @@ Falls bereits andere Custom Layouts vorhanden sind oder die Reihenfolge abweicht
 
 ## Theme
 
-`themes/swiftkey-gray-blue.zip` ist ein importierbares Advanced Theme für **FUTO Keyboard 0.1.30 oder neuer**. Es verwendet eckige hellgraue Tasten sowie dunkle Funktionstasten mit blauer Beschriftung und Symbolen. Hinweise werden zentriert und leicht tiefer gesetzt; Text und Hinweise sind vergrößert. Die vertikalen Tastenabstände sind um 15 % reduziert.
+`themes/swiftkey-gray-blue.zip` ist ein importierbares Advanced Theme für **FUTO Keyboard 0.1.30 oder neuer**. Es verwendet leicht gerundete hellgraue Tasten sowie dunkle Funktionstasten mit blauer Beschriftung und Symbolen. Hinweise werden zentriert und tiefer gesetzt; Text und Hinweise sind vergrößert. Die vertikalen Tastenabstände sind um 30 % reduziert.
 
 Zum Installieren in **FUTO Settings → Themes** die Importfunktion öffnen und die ZIP-Datei auswählen. Die bearbeitbaren Quelldateien liegen unter `themes/swiftkey/`.
 
-Die Long-press-Optionen nutzen `center_hints`, `scale_text = 1.15` und `scale_hints = 1.2`. Das obere Asset-Padding verschiebt die Hints leicht nach unten; `gap = [1, 0.85, 1, 0.85]` verringert die vertikalen Abstände. Das [FUTO-Theme-Format](https://docs.keyboard.futo.tech/theme/advanced) erlaubt weiterhin keine freie Positionierung oder beliebige Skalierung der eigentlichen Popup-Box.
+Die Long-press-Optionen nutzen `center_hints`, `scale_text = 1.15` und `scale_hints = 1.2`. Das obere Asset-Padding verschiebt die Hints leicht nach unten; `gap = [1, 0.70, 1, 0.70]` verringert die vertikalen Abstände. Das [FUTO-Theme-Format](https://docs.keyboard.futo.tech/theme/advanced) erlaubt weiterhin keine freie Positionierung oder beliebige Skalierung der eigentlichen Popup-Box.
