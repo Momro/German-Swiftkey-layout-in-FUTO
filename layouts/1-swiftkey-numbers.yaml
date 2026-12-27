@@ -5,6 +5,9 @@ rows:
   - letters: "1 2 3 4 5 6 7 8 9 0"
   - letters: "@ # $ & _ - ( ) = %"
   - letters:
+      - type: base
+        spec: "#+=|!code/key_to_number_layout"
+        attributes: { width: FunctionalKey, style: Functional, showPopup: false, moreKeyMode: OnlyExplicit }
       - "\""
       - "*"
       - "'"
@@ -16,9 +19,6 @@ rows:
       - $delete
   - bottom:
       - $alphabet
-      - type: base
-        spec: "#+=|!code/key_to_number_layout"
-        attributes: { width: FunctionalKey, style: Functional, showPopup: false, moreKeyMode: OnlyExplicit }
       - {type: base, spec: ",", attributes: { moreKeyMode: OnlyExplicit }}
       - $space
       - {type: base, spec: ".", moreKeys: ["!", "?"], hint: "!?", attributes: { moreKeyMode: OnlyExplicit }}
