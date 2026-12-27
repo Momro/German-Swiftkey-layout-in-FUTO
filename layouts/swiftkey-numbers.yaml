@@ -19,8 +19,6 @@ rows:
       - type: base
         spec: "#+=|!code/key_to_number_layout"
         attributes: { width: FunctionalKey, style: Functional, showPopup: false, moreKeyMode: OnlyExplicit }
-      - type: action
-        attributes: { moreKeyMode: OnlyExplicit }
       - {type: base, spec: ",", attributes: { moreKeyMode: OnlyExplicit }}
       - $space
       - {type: base, spec: ".", moreKeys: ["!", "?"], hint: "!?", attributes: { moreKeyMode: OnlyExplicit }}
