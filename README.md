@@ -22,6 +22,20 @@ Danach in der Sprachliste **SwiftKey QWERTZ** auswählen. Die Bedienung erfolgt 
 
 Falls bereits andere Custom Layouts vorhanden sind oder die Reihenfolge abweicht, müssen die Werte unter `layoutSetOverrides` in `layouts/0-swiftkey-qwertz.yaml` an die tatsächlichen Indizes angepasst werden. Das Verschieben von Custom Layouts ändert diese Indizes. Vorausgesetzt wird eine FUTO-Version, die `customN`-Verknüpfungen in `layoutSetOverrides` unterstützt.
 
+## Long-press-Aktionen
+
+Im Buchstaben-Layer sind zusätzliche FUTO-Aktionen hinterlegt:
+
+| Taste | Long-press-Aktion |
+| --- | --- |
+| **Z** | Undo |
+| **X** | Cut |
+| **C** | Copy |
+| **V** | Paste |
+| **R** | Redo |
+
+Die bisherigen Long-press-Zeichen auf diesen Tasten bleiben jeweils erhalten.
+
 ## Theme
 
 `themes/swiftkey-gray-blue-v6.zip` ist ein importierbares Advanced Theme für **FUTO Keyboard 0.1.30 oder neuer** und erscheint als **SwiftKey Grau Blau V6**. Es verwendet gerundete hellgraue Tasten sowie dunkle Funktionstasten mit blauer Beschriftung und Symbolen. Text und Hinweise sind vergrößert; die Hints sitzen durch `center_hints = false` tiefer, aber rechts statt mittig.
